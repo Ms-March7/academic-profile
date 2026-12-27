@@ -1,88 +1,37 @@
 # Beichen Wang (王北辰)
 
-Ph.D. student in **Computational and Applied Mathematics** at **Qiuzhen College, Tsinghua University** (2026.09-2029.06).
+I'm a PhD student at Tsinghua University. I study how language models compare figures across financial reports and explain changes in earnings. My mathematical research focuses on homogenization and partial differential equations.
 
-I work at the intersection of **Transformer-based large language models**, **quantitative research**, **computational mathematics**, and **AI for Science**. My current interests include autoregressive modeling, LLM agents, event-driven market signals, and research workflow automation.
+## Papers and preprints
 
-Contact: [wbc23@mails.tsinghua.edu.cn](mailto:wbc23@mails.tsinghua.edu.cn)
+### [Quantitative Homogenization and Uniform Lipschitz Estimates for Lamé-Stokes Systems](https://arxiv.org/abs/2606.05098)
 
----
+Beichen Wang · 2026 · Sole author
 
-## Research Interests
+I derived the effective elasticity equations for a material with periodically distributed incompressible inclusions. Under suitable regularity assumptions, I proved that the L² error in displacement is O(ε), where ε is the microscopic period. I also obtained bounds on the displacement gradient and the pressure inside the inclusions that are independent of ε.
 
-- **Transformer-based and autoregressive models**: large language models, tool use, retrieval, agents, and structured reasoning workflows.
-- **LLM-assisted quantitative research**: event-driven signal extraction, news-to-signal pipelines, time-series modeling, and risk-aware validation.
-- **Computational mathematics**: numerical methods, scientific computing, PDEs, multiscale modeling, and homogenization theory.
-- **AI for Science**: AI-assisted mathematical discovery, molecular/material design, and research automation.
+### [OLEDLM: A Unified Language Model for OLED Molecular Design](https://arxiv.org/abs/2607.20194)
 
----
+Fukang Wen, Yuchong Tang, Jingyuan Li, Beichen Wang, et al. · 2026
 
-## Publications & Preprints
+We trained a language model to generate molecules with specified optoelectronic properties. I helped curate the molecular data and fine-tune a BERT model for property prediction and a Llama model for conditional generation.
 
-- [**Quantitative Homogenization Theory for Lamé-Stokes Coupled Systems**](https://arxiv.org/abs/2606.05098) — single-author preprint.
-- [**AI Mathematician as a Partner in Advancing Mathematical Discovery - A Case Study in Homogenization Theory**](https://arxiv.org/abs/2510.26380) — co-first author; ICAIS 2025 Outstanding Paper.
+### [AI Mathematician as a Partner in Advancing Mathematical Discovery — A Case Study in Homogenization Theory](https://arxiv.org/abs/2510.26380)
 
----
+Yuanhang Liu, Beichen Wang, Peng Li, Yang Liu · ICAIS 2025 Responsible AI Research Award
 
-## Selected Work
+I helped break the proof into smaller problems, check the assumptions behind intermediate steps, and close gaps in the regularity argument.
 
-### AI-Assisted Mathematical Discovery
+## Research projects
 
-Co-first author of **AI Mathematician as a Partner in Advancing Mathematical Discovery**, an **ICAIS 2025 Outstanding Paper**.
+- **Financial reasoning.** I build agents that trace claims to the filings available on a given date and check whether a company used consistent accounting definitions across reporting periods.
+- **Event-driven market signals.** My private AI-for-Trading prototype extracts events from financial news. I use live market data to evaluate the resulting signals.
+- **Molecular design.** Beyond OLEDLM, I have explored methods for representing and generating metal–organic frameworks.
 
-- Focus: LLM-assisted proof exploration, human-AI collaboration, and mathematical discovery workflows.
-- Link: [arXiv:2510.26380](https://arxiv.org/abs/2510.26380)
+## Selected honors
 
-### LLM-Based Quantitative Research
+- 2026 · Meritorious Graduate, Tsinghua University
+- 2025 · Creative Paper Award, Qiuzhen College, Tsinghua University
+- 2020–2022 · Zhejiang Provincial Government Scholarship, three consecutive years
 
-Working on a private **AI-for-Trading research prototype** with live-market validation and investor-facing exploration.
-
-- Focus: event-driven market signals, news-to-signal extraction, structured research workflows, and realistic validation.
-- Status: private prototype; implementation details and performance metrics are not publicly disclosed.
-
-### Computational Mathematics Background
-
-Earlier mathematical research focused on **PDEs and quantitative homogenization theory**, especially the Lamé-Stokes coupled system.
-
-- Link: [arXiv:2606.05098](https://arxiv.org/abs/2606.05098)
-- Topics: two-scale expansions, mixed variational methods, convergence-rate estimates, and corrector regularity.
-- This work trained me in rigorous analysis, multiscale modeling, and proof-based problem solving.
-
-### AI for Molecules and Materials
-
-I have also explored AI for Science problems related to molecular and material design, including OLED molecular design and MOF representation/generation.
-
----
-
-## Education
-
-- **Ph.D. in Computational and Applied Mathematics**, Qiuzhen College, Tsinghua University, 2026.09-2029.06
-- **M.S. in Mathematics**, Qiuzhen College, Tsinghua University, 2023.09-2026.06
-- **B.S. in Mathematics and Applied Mathematics**, Ningbo University, 2019.09-2023.06
-
----
-
-## Skills
-
-- **Programming**: Python, C/C++
-- **LLM systems**: Transformer-based models, autoregressive modeling, prompt workflows, tool use, retrieval, and structured extraction
-- **Quantitative research**: event-driven signals, market data workflows, time-series modeling, backtesting concepts, and risk-aware evaluation
-- **Mathematics**: numerical analysis, PDEs, multiscale modeling, probability, statistics, and scientific computing
-
----
-
-## Honors
-
-- **ICAIS 2025 Outstanding Paper Award**
-- **Tsinghua Qiuzhen College Creative Paper Award**, 2025
-- **Tsinghua University Graduate with Merit**, 2026
-- **Chinese Mathematics Competitions, Final Round**, Second Prize, 2023
-- **Mathematical Contest in Modeling**, Honorable Mention
-- **Shenzhen Cup Mathematical Modeling Challenge**, Third Prize
-- **Zhejiang Provincial Government Scholarship**, 2020, 2021, 2022
-
----
-
-## Open To
-
-Research internships and collaborations in **quantitative research**, **LLM systems**, **computational mathematics**, and **AI for Science**.
+[GitHub](https://github.com/Ms-March7) · [1277990806@qq.com](mailto:1277990806@qq.com)
