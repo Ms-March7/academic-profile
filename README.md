@@ -1,6 +1,6 @@
 # Beichen Wang (王北辰)
 
-I'm a PhD student at Tsinghua University. I study how language models compare figures across financial reports and explain changes in earnings. My mathematical research focuses on homogenization and partial differential equations.
+I'm a PhD student at Tsinghua University. As a data science research intern at Tencent FinTech through Project Up (腾讯青云计划), I study how large language models compare figures across financial reports and explain changes in earnings. My mathematical research focuses on homogenization and partial differential equations.
 
 ## Papers and preprints
 
